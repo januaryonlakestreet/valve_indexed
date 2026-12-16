@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valve-indexed"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = ["hidapi>=0.14", "numpy"]
+
+[tool.setuptools]
+py-modules = ["valve_indexed", "pose"]
